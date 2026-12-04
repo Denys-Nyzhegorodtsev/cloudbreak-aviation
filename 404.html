@@ -6,7 +6,7 @@
 <title>Page not found · Cloudbreak Aviation</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/images/clouds.jpg"><link rel="preload" as="image" href="assets/images/plane.webp">
+<link rel="preload" as="image" href="/assets/images/clouds.jpg"><link rel="preload" as="image" href="/assets/images/plane.webp">
 <style>
 /* VOICE: calm, a little wry — the jet has simply drifted off its flight path.
    IDEA: the same flight as the home hero, with a giant 404 sitting in the sky behind the jet.
@@ -26,7 +26,7 @@ a{color:inherit;text-decoration:none}
 <style>
 .sky{position:fixed;inset:0;overflow:hidden;background:#7a6152}
 .ph{position:absolute;left:0;top:0;width:100%;height:100%;will-change:transform,opacity}
-.ph::before{content:"";position:absolute;inset:0;background:url(assets/images/clouds.jpg) center/cover}
+.ph::before{content:"";position:absolute;inset:0;background:url(/assets/images/clouds.jpg) center/cover}
 .ph.flip::before{transform:scaleX(-1)}
 #pb{opacity:0}
 .tint{position:fixed;inset:0;background:linear-gradient(180deg,rgba(40,28,20,.3),rgba(40,28,20,0) 35%,rgba(40,28,20,0) 65%,rgba(40,28,20,.3))}
@@ -61,7 +61,7 @@ header.open{color:var(--ink);text-shadow:none}header.open::after{opacity:.18}
 <div id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
  <div><span class="ml">Navigation</span>
   <ul><li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#insights">Insights</a></li><li><a href="/#contact">Contact</a></li></ul></div>
- <div class="mf"><span>© 2026 Cloudbreak Aviation</span><span>Made with <img src="assets/images/heart.png" alt="love" width="17" height="12" style="display:inline-block;vertical-align:-.05em;margin:0 .12em"> by DD.NYC®</span></div>
+ <div class="mf"><span>© 2026 Cloudbreak Aviation</span><span>Made with <img src="/assets/images/heart.png" alt="love" width="17" height="12" style="display:inline-block;vertical-align:-.05em;margin:0 .12em"> by DD.NYC®</span></div>
 </div>
 
 <style>
@@ -82,7 +82,7 @@ main{position:fixed;inset:0;z-index:5}
 </style>
 <main>
  <h1 class="num" aria-label="404 — page not found"><span>4</span><span>0</span><span>4</span></h1>
- <div class="plane" aria-hidden="true"><div class="pi"><img src="assets/images/plane.webp" alt="" width="747" height="427"></div></div>
+ <div class="plane" aria-hidden="true"><div class="pi"><img src="/assets/images/plane.webp" alt="" width="747" height="427"></div></div>
  <div class="msg"><p>You've Drifted Off Course. Looks like you're off the flight path. Let's get you back on track.</p>
   <a href="/">[ BACK TO HOME ]</a></div>
 </main>
