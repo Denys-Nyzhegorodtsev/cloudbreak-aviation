@@ -1,0 +1,12 @@
+/* About: heading filled letter by letter behind a slanted front */
+.about{position:relative;padding:clamp(90px,16vh,170px) max(4vw,16px) clamp(70px,12vh,130px);max-width:1440px;margin:0 auto}
+.about .corner{position:absolute;color:var(--mute);font:13px/1 "Geist Mono",monospace}
+.about h2{margin:0;font-weight:500;font-size:clamp(30px,4.4vw,62px);line-height:1.08;letter-spacing:-.035em;text-wrap:pretty}
+.about h2 .tag{display:inline-flex;flex-direction:column;align-items:flex-start;gap:5px;vertical-align:.55em;margin-right:.45em;font:400 11px/1 "Geist Mono",monospace;letter-spacing:.04em;text-transform:uppercase}
+.about h2 .tag b{font-weight:400;border:1px solid var(--ink);border-radius:3px;padding:3px 4px}
+.about h2 .tag span{background:var(--ink);color:var(--bg);border-radius:3px;padding:4px 6px}
+.about h2 .wd{display:inline-block;white-space:nowrap}
+.about h2 .ch{color:#cfc7bd}.nog .about h2 .ch{color:inherit}
+.about .grid{display:grid;grid-template-columns:1fr minmax(0,320px);gap:40px;margin-top:clamp(48px,8vh,96px);align-items:end}
+.about .note{color:var(--mute);text-transform:uppercase;line-height:1.5;margin:0}
+@media(max-width:700px){.about h2{text-indent:0}.about .grid{grid-template-columns:1fr}}
