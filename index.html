@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/services.css">
 <link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/slider.css">
 </head>
 <body>
 
@@ -61,6 +62,15 @@
   <p class="mono note">We are not a broker and not a booking desk. We are the team behind the aircraft — managing crews, records and budgets, advising on fleet strategy, and protecting the long-term value of every asset we touch.</p></div>
 </section>
 
+<section class="slider" id="insights" aria-roledescription="carousel" aria-label="Inspirational skylines" tabindex="-1">
+ <div id="track"></div><div class="shade"></div>
+ <div class="lbl">Inspirational skylines</div>
+ <div class="q" aria-live="polite"><div><blockquote id="qt">It is possible to fly without motors, but not without knowledge and skill.</blockquote><cite id="qa"><span>Wilbur Wright</span></cite></div></div>
+ <div class="ctl"><button id="prev" aria-label="Previous slide">[ PREV ]</button>
+  <span class="ticks" id="ticks" aria-hidden="true"></span>
+  <button id="next" aria-label="Next slide">[ NEXT ]</button></div>
+</section>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="js/core.js"></script>
@@ -71,5 +81,6 @@
 <script src="js/plane.js"></script>
 <script src="js/stage.js"></script>
 <script src="js/about.js"></script>
+<script src="js/slider.js"></script>
 </body>
 </html>

@@ -1,0 +1,21 @@
+/* Quote slider: deck of full-screen photos with shrink → fly-off → grow transition */
+.slider{position:relative;height:100vh;min-height:580px;overflow:hidden;color:#fff;background:var(--bg)}
+.sl{position:absolute;inset:0;overflow:hidden;visibility:hidden;will-change:transform;z-index:1}
+.sl.under{visibility:visible;z-index:2}
+.sl.on{visibility:visible;z-index:3;box-shadow:0 0 60px rgba(20,14,10,.35)}
+.slider .shade,.slider .lbl,.q,.ctl{z-index:5}
+.sl.on{visibility:visible}
+.sl .im{position:absolute;inset:0;background:center/cover no-repeat}
+.slider .shade{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 50%,rgba(25,18,12,.38),rgba(25,18,12,0) 62%)}
+.slider .lbl{position:absolute;top:84px;left:0;right:0;text-align:center;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.q{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:0 max(6vw,20px);pointer-events:none}
+.q blockquote{margin:0 auto;max-width:780px;font-size:clamp(30px,3.6vw,52px);font-weight:500;line-height:1;letter-spacing:-.04em;text-wrap:balance;text-shadow:0 2px 30px rgba(0,0,0,.3)}
+.q .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}.q .w>span{display:inline-block}
+.q cite{display:block;margin-top:16px;font-style:normal;font-size:15px;font-weight:500;letter-spacing:-.01em;overflow:hidden}.q cite span{display:inline-block}
+.ctl{position:absolute;bottom:clamp(18px,4.5vh,38px);left:0;right:0;display:flex;justify-content:center;align-items:center;gap:clamp(24px,5vw,64px)}
+.ctl button{all:unset;cursor:pointer;font:15px "Geist Mono",monospace;letter-spacing:.04em;padding:12px 4px;opacity:.95;white-space:pre}
+.ctl button:hover{opacity:1}.ctl button:focus-visible{outline:1px solid #fff;outline-offset:2px}
+.ctl button:disabled{opacity:.45;cursor:default}
+.ticks{display:flex;align-items:flex-end;gap:14px;height:26px}
+.ticks i{flex:none;width:2px;height:26px;background:#fff;opacity:.55;transform:scaleY(.46);transform-origin:50% 100%;transition:transform .35s ease,opacity .35s ease}
+.ticks i.on{transform:scaleY(1);opacity:1}
