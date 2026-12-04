@@ -1,0 +1,5 @@
+/* Stepped masks: #m0 (page jumps, absolute offset columns) and #m1 (scroll transition, columns grow from the bottom) */
+.mask{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:20}
+.mask .g{position:absolute;inset:0;transform:translateY(100%)}
+.mask i{position:absolute;height:230%;background:var(--bg)}
+#m1{display:flex;align-items:flex-end}#m1 b{display:block;background:var(--bg);margin-right:-1px}
