@@ -1,0 +1,10 @@
+/* Footer: wordmark revealed from blur */
+footer{padding:clamp(56px,11vh,120px) max(3vw,16px) 22px;overflow:hidden}
+.big{display:block;width:100%;height:auto;margin:0;will-change:filter,transform}
+.nog .big{filter:none;opacity:1}
+footer ul{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 34px;list-style:none;padding:0;margin:clamp(48px,9vh,96px) 0 clamp(40px,8vh,90px)}
+footer ul a{font-size:14px;padding:10px 0;display:inline-block}
+footer ul a:hover{text-decoration:underline;text-underline-offset:4px}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:14px;font-size:13px;color:var(--mute)}
+.legal span:last-child{color:var(--ink)}
+@media(max-width:600px){footer ul{flex-direction:column;align-items:flex-start;margin:24px 0 28px;gap:0}.legal{flex-direction:column}}
