@@ -1,0 +1,9 @@
+/* Services: core capabilities, revealed by the stepped mask */
+.caps{position:absolute;inset:0;background:var(--bg);visibility:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-content:center;padding:96px max(4vw,16px) 40px}
+.caps h2{margin:6px 0 0;font-weight:400;font-size:clamp(34px,4.4vw,60px);line-height:1;letter-spacing:-.035em}
+.caps .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;padding:20px 0;border-top:1px solid var(--line)}
+.caps .row:last-child{border-bottom:1px solid var(--line)}
+.caps h3{margin:0;font-weight:400;font-size:clamp(18px,1.7vw,24px);line-height:1.1;letter-spacing:-.015em;color:#7d7066}
+.caps p{margin:0;font-size:14px;line-height:1.45}
+@media(max-width:800px){.caps{grid-template-columns:1fr;align-content:start;gap:20px;padding-top:88px;overflow-y:auto}.caps .row{grid-template-columns:1fr;gap:6px;padding:14px 0}}
+.nog .stage-wrap{height:auto}.nog .stage{position:relative;height:auto}.nog .hero{position:relative;height:100vh;min-height:560px}.nog .caps{position:relative;visibility:visible;min-height:100vh}.nog #m1,.nog #m0{display:none}.nog .stage{overflow:visible}
