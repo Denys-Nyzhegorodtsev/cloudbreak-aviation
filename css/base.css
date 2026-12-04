@@ -1,0 +1,13 @@
+/* Cloudbreak Aviation — design notes
+   VOICE: calm, premium private aviation — air, warm light, slow confident motion.
+   IDEA: a flight — the jet holds still while the sky streams past it; stepped ivory masks are the cloud breaks between scenes.
+   PICTURE: the client's jet PNG over their cloud photo, which glides opposite the heading to sell the flight.
+   COLOUR and TYPE: ivory #fbf5ea, cocoa ink #2b211b, warm cloud browns; Geist + Geist Mono labels.
+   LAYOUT: fixed header; sticky stage hero → stepped mask → capabilities; letter-fill H2; card-transition quote slider; blurred footer. */
+:root{color-scheme:light;--bg:#fbf5ea;--ink:#2b211b;--mute:#8d7f73;--line:#e4d7c6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Geist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.mono{font-family:"Geist Mono",ui-monospace,monospace;font-size:13px;letter-spacing:.03em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.heart{display:inline-block;vertical-align:-.05em;margin:0 .12em}
