@@ -1,0 +1,8 @@
+/* Preloader: the name splits apart and comes into focus */
+#loader{position:fixed;inset:0;z-index:80;background:var(--bg);display:none;place-items:center;padding:0 20px}
+.js:not(.nog) #loader{display:grid;animation:failsafe .4s 7s forwards}
+@keyframes failsafe{to{opacity:0;visibility:hidden}}
+.ld{position:relative;display:flex;justify-content:center;gap:.28em;font-size:clamp(22px,2.6vw,34px);letter-spacing:-.02em;white-space:nowrap}
+.ld>span{display:inline-block;opacity:0;filter:blur(20px)}
+.ld p{position:absolute;left:50%;top:50%;width:min(300px,60vw);margin:0;transform:translate(-50%,-50%);font-size:14px;line-height:1.4;text-align:center;white-space:normal;letter-spacing:0;color:var(--mute);opacity:0}
+#m0{position:fixed;z-index:90}
