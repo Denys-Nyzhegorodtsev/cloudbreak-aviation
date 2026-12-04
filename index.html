@@ -9,9 +9,11 @@
 <script>document.documentElement.classList.add('js');if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('nog')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/images/sky.jpg"><link rel="preload" as="image" href="assets/images/plane.webp">
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/header.css">
 <link rel="stylesheet" href="css/mobile-menu.css">
+<link rel="stylesheet" href="css/hero.css">
 </head>
 <body>
 
@@ -22,6 +24,19 @@
  <div><span class="ml">Navigation</span>
   <ul><li><a href="#top" data-go>Home</a></li><li><a href="#services" data-go>Services</a></li><li><a href="#insights" data-go>Insights</a></li><li><a href="#contact" data-go>Contact</a></li></ul></div>
  <div class="mf"><span>© 2026 Cloudbreak Aviation</span><span>Made with <img src="assets/images/heart.png" alt="love" width="17" height="12" class="heart"> by DD.NYC®</span></div>
+</div>
+
+<div class="stage-wrap" id="top">
+ <div class="stage">
+  <section class="hero" aria-label="Intro">
+   <div class="sky" id="sky"></div><canvas id="cl" aria-hidden="true"></canvas>
+   <div class="tint"></div>
+   <div class="plane"><div class="pi"><img src="assets/images/plane.webp" alt="White Cloudbreak business jet in flight" width="747" height="427"></div></div>
+   <h1><span class="ln"><span>Your Trusted</span></span><span class="ln"><span>Aviation Partner</span></span></h1>
+   <div class="desc"><p>Cloudbreak Aviation combines strict standards and expertise to deliver progressive solutions in aviation management, strategic consulting, and asset optimization.</p>
+    <a href="#services" data-go>[ <u>EXPLORE OUR SERVICES</u> ]</a></div>
+  </section>
+ </div>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
