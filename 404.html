@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · Cloudbreak Aviation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/images/clouds.jpg"><link rel="preload" as="image" href="assets/images/plane.webp">
+<style>
+/* VOICE: calm, a little wry — the jet has simply drifted off its flight path.
+   IDEA: the same flight as the home hero, with a giant 404 sitting in the sky behind the jet.
+   PICTURE: cloud photo gliding opposite the heading, the client's jet PNG in front of the numerals.
+   COLOUR and TYPE: warm cloud browns, white type; Geist light for the numerals, Geist Mono for the button.
+   LAYOUT: transparent header, 404 top-left, jet across the middle, message and button lower right. */
+:root{color-scheme:light;--bg:#fbf5ea;--ink:#2b211b}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#6e5a4e;color:#fff;font:16px/1.5 Geist,system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.sky{position:fixed;inset:0;overflow:hidden;background:#7a6152}
+.ph{position:absolute;left:0;top:0;width:100%;height:100%;will-change:transform,opacity}
+.ph::before{content:"";position:absolute;inset:0;background:url(assets/images/clouds.jpg) center/cover}
+.ph.flip::before{transform:scaleX(-1)}
+#pb{opacity:0}
+.tint{position:fixed;inset:0;background:linear-gradient(180deg,rgba(40,28,20,.3),rgba(40,28,20,0) 35%,rgba(40,28,20,0) 65%,rgba(40,28,20,.3))}
+header{position:fixed;z-index:10;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px max(4vw,16px);text-shadow:0 1px 14px rgba(30,20,12,.35)}
+header .brand{font-size:15px;font-weight:500}
+header ul{display:flex;gap:clamp(20px,7vw,110px);margin:0;padding:0;list-style:none}
+header ul a{font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:10px 0;display:inline-block;opacity:.9}
+header ul a:hover,header ul a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
+#menu{all:unset;display:none;cursor:pointer;font-size:13px;letter-spacing:.04em;padding:12px 0 12px 16px}
+#menu:focus-visible{outline:1px solid currentColor}
+header::after{content:"";position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:0;height:1px;background:currentColor;opacity:0;transition:opacity .4s}
+header.open{color:var(--ink);text-shadow:none}header.open::after{opacity:.18}
+#mnav{position:fixed;inset:0;z-index:9;display:none;flex-direction:column;justify-content:space-between;padding:92px 16px 24px;color:var(--ink);
+ background:rgba(251,245,234,.62);-webkit-backdrop-filter:blur(26px) saturate(1.05);backdrop-filter:blur(26px) saturate(1.05);opacity:0}
+#mnav.show{display:flex}
+#mnav ul{list-style:none;margin:10px 0 0;padding:0}
+#mnav li a{display:block;font-size:34px;line-height:1.12;letter-spacing:-.03em;padding:2px 0}
+#mnav .ml,#mnav .mf{font:12px/1.4 "Geist Mono",monospace;letter-spacing:.03em;color:#8d7f73}
+#mnav .mf{display:flex;justify-content:space-between;gap:12px}
+@media(max-width:700px){header nav{display:none}#menu{display:block}}
+@media(min-width:701px){#mnav{display:none!important}}
+</style>
+<div class="sky" aria-hidden="true"><i class="ph" id="pa"></i><i class="ph flip" id="pb"></i></div>
+<div class="tint" aria-hidden="true"></div>
+<header><a class="brand" href="/">Cloudbreak Aviation</a>
+ <nav aria-label="Main"><ul>
+  <li><a href="/">Home</a></li>
+  <li><a href="/#services">Services</a></li>
+  <li><a href="/#insights">Insights</a></li>
+  <li><a href="/#contact">Contact</a></li></ul></nav>
+ <button id="menu" aria-expanded="false" aria-controls="mnav">MENU</button></header>
+<div id="mnav" role="dialog" aria-modal="true" aria-label="Menu">
+ <div><span class="ml">Navigation</span>
+  <ul><li><a href="/">Home</a></li><li><a href="/#services">Services</a></li><li><a href="/#insights">Insights</a></li><li><a href="/#contact">Contact</a></li></ul></div>
+ <div class="mf"><span>© 2026 Cloudbreak Aviation</span><span>Made with <img src="assets/images/heart.png" alt="love" width="17" height="12" style="display:inline-block;vertical-align:-.05em;margin:0 .12em"> by DD.NYC®</span></div>
+</div>
+
+<style>
+main{position:fixed;inset:0;z-index:5}
+.num{position:absolute;left:max(3vw,12px);top:clamp(70px,13vh,120px);margin:0;font-weight:300;font-size:clamp(150px,30vw,440px);line-height:.8;letter-spacing:-.06em;display:flex}
+.num span{display:inline-block}
+.plane{position:absolute;z-index:2;left:36%;top:22%;width:min(56vw,860px)}
+.plane img{width:100%;height:auto;display:block;filter:drop-shadow(0 40px 50px rgba(50,30,18,.35))}
+.msg{position:absolute;z-index:3;left:50%;bottom:clamp(40px,11vh,110px);width:min(360px,calc(100% - 32px));font-size:clamp(15px,1.25vw,18px);line-height:1.3}
+.msg p{margin:0}
+.msg a{display:inline-block;margin-top:22px;padding:8px 0;font:13px "Geist Mono",monospace;letter-spacing:.06em;border-bottom:1px solid rgba(255,255,255,.7)}
+.msg a:hover,.msg a:focus-visible{border-bottom-color:#fff;outline:none}
+@media(max-width:700px){
+ .num{left:50%;transform:translateX(-50%);top:clamp(84px,15vh,120px);font-size:min(52vw,46vh);letter-spacing:-.07em}
+ .plane{left:3%;top:calc(clamp(84px,15vh,120px) + min(52vw,46vh)*.42);width:97vw}
+ .msg{left:16px;bottom:max(32px,7vh);width:calc(100% - 32px);font-size:15px}
+ .msg a{margin-top:18px;font-size:14px}}
+</style>
+<main>
+ <h1 class="num" aria-label="404 — page not found"><span>4</span><span>0</span><span>4</span></h1>
+ <div class="plane" aria-hidden="true"><div class="pi"><img src="assets/images/plane.webp" alt="" width="747" height="427"></div></div>
+ <div class="msg"><p>You've Drifted Off Course. Looks like you're off the flight path. Let's get you back on track.</p>
+  <a href="/">[ BACK TO HOME ]</a></div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script>
+{
+const G=window.gsap, RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* mobile menu: page blurs behind a full-screen panel; items come into focus one by one */
+const hdr=document.querySelector('header'), menu=document.querySelector('#menu'), mnav=document.querySelector('#mnav');
+const items=()=>[...mnav.querySelectorAll('.ml, li, .mf')];
+let mt=null;
+function openMenu(){hdr.classList.add('open');menu.textContent='CLOSE';menu.setAttribute('aria-expanded',true);mnav.classList.add('show');
+  if(!G||RM){mnav.style.opacity=1;return} if(mt)mt.kill();
+  mt=G.timeline().to(mnav,{opacity:1,duration:.45,ease:'power2.out'},0)
+   .fromTo(items(),{opacity:0,filter:'blur(12px)',y:6},{opacity:1,filter:'blur(0px)',y:0,duration:.6,ease:'power2.out',stagger:.07},.12)}
+function closeMenu(){if(!hdr.classList.contains('open'))return;hdr.classList.remove('open');menu.textContent='MENU';menu.setAttribute('aria-expanded',false);
+  if(!G||RM){mnav.classList.remove('show');mnav.style.opacity=0;return} if(mt)mt.kill();
+  mt=G.timeline({onComplete:()=>mnav.classList.remove('show')})
+   .to(items().reverse(),{opacity:0,filter:'blur(10px)',duration:.35,ease:'power1.in',stagger:.04},0)
+   .to(mnav,{opacity:0,duration:.4,ease:'power2.in'},.2)}
+menu.onclick=()=>hdr.classList.contains('open')?closeMenu():openMenu();
+addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+if(G&&!RM){
+  /* sky glides up-right, opposite the jet's heading; a mirrored copy fades in as each pass ends */
+  const DX=.843, DY=-.54, PASS=11, FADE=3; let tls=[];
+  const build=()=>{tls.forEach(t=>t.kill());tls=[];
+    const vw=innerWidth, vh=innerHeight, mx=Math.round(vw*.75), my=Math.round(mx*-DY/DX), ar=16/9;
+    let w=vw+mx, h=vh+my; if(w/h<ar) w=Math.ceil(h*ar); else h=Math.ceil(w/ar);
+    ['#pa','#pb'].forEach((id,i)=>{const el=document.querySelector(id); Object.assign(el.style,{width:w+'px',height:h+'px'});
+      tls.push(G.timeline({repeat:-1,repeatDelay:PASS-2*FADE,delay:i*(PASS-FADE)})
+        .fromTo(el,{x:-mx,y:0},{x:0,y:-my,duration:PASS,ease:'none'},0)
+        .fromTo(el,{opacity:i?0:1},{opacity:1,duration:FADE,ease:'sine.inOut'},0)
+        .to(el,{opacity:0,duration:FADE,ease:'sine.inOut'},PASS-FADE));});};
+  build(); addEventListener('resize',()=>{clearTimeout(build.t);build.t=setTimeout(build,300)});
+
+  /* calm flight, same as the home page */
+  G.to('.pi',{rotation:-1.5,duration:6.5,ease:'sine.inOut',yoyo:true,repeat:-1,delay:.4});
+  G.to('.pi',{y:-12,duration:4.8,ease:'sine.inOut',yoyo:true,repeat:-1});
+  G.to('.pi',{x:-26,yPercent:3.5,scale:1.02,duration:7.5,ease:'sine.inOut',yoyo:true,repeat:-1,delay:1});
+  const qx=G.quickTo('.plane','x',{duration:1.4,ease:'power3'}), qy=G.quickTo('.plane','y',{duration:1.4,ease:'power3'});
+  addEventListener('pointermove',e=>{qx((e.clientX/innerWidth-.5)*-28);qy((e.clientY/innerHeight-.5)*-18)});
+
+  /* entrance: numerals come into focus one by one, the jet flies in along its heading, then the message */
+  G.timeline()
+   .from('.num span',{opacity:0,filter:'blur(24px)',yPercent:8,duration:1.2,ease:'power2.out',stagger:.15})
+   .from('.plane',{xPercent:42,yPercent:-40,opacity:0,duration:2.2,ease:'power3.out'},.2)
+   .from('header',{opacity:0,y:-10,duration:.8},.5)
+   .from('.msg>*',{opacity:0,y:14,filter:'blur(6px)',duration:.8,ease:'power2.out',stagger:.15},1.2);
+}
+}
+</script>
+</body>
+</html>
