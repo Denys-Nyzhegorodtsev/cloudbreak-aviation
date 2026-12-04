@@ -1,0 +1,15 @@
+/* Transparent fixed header: white over photos, ink over ivory */
+#hdr{position:fixed;z-index:50;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px max(4vw,16px);color:#fff;background:transparent;transition:color .4s}
+#hdr:not(.light):not(.open){text-shadow:0 1px 14px rgba(30,20,12,.35)}
+#hdr.light{color:var(--ink)}
+#hdr .brand{font-size:15px;font-weight:500}
+#hdr ul{display:flex;gap:clamp(24px,7vw,110px);margin:0;padding:0;list-style:none}
+#hdr ul a,#menu{font-size:13px;text-transform:uppercase;letter-spacing:.04em;padding:10px 0;display:inline-block;opacity:.9}
+#hdr ul a:hover,#hdr ul a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:4px}
+#menu{all:unset;display:none;cursor:pointer;font-size:13px;letter-spacing:.04em;padding:12px 0 12px 16px}
+#menu:focus-visible{outline:1px solid currentColor}
+#hdr::after{content:"";position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:0;height:1px;background:currentColor;opacity:0;transition:opacity .4s}
+#hdr.open{color:var(--ink)}#hdr.open::after{opacity:.18}
+@media(max-width:700px){#menu{display:block}#hdr nav{display:none}}
+
+@media(max-width:700px){#hdr .brand{font-size:18px}#menu{font-size:15px}}
